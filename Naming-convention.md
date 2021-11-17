@@ -17,4 +17,12 @@ Name: `ErrorPageComponent` <br>
 Component selector: `app-error-page`
 
 ### Class constants
-You can use uppercase naming: `HELP_PAGE_ROUTES`
+You can use uppercase naming: `HELP_PAGE_ROUTES`.
+
+### CSS class names
+We use BEM naming convention for CSS class names.
+
+### SCSS variables
+#### Colors
+`$color-#{color}-#{grade}` <br>
+Example: `$color-gray-100`

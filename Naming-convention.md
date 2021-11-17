@@ -1,5 +1,7 @@
 # Naming convention for the data and code entities
 
+## General
+
 | Term in code | Disambiguation `RU` | Disambiguation `EN` |
 | :-- |:-- | :--|
 | drug | вещество | drug, formulation |
@@ -7,3 +9,9 @@
 | active substance | действующее вещество | — |
 | drugs list | список веществ в поисковой выдаче или где-л. еще. Называется так независимо от того, как выглядят элементы списка (например в виде строк таблицы) | a list of substances in the search results or somewhere else. It's named so regardless of how the elements of the list look (for example, they are table rows) |
 | species list | список организмов в поисковой выдаче или где-л. еще. Называется так независимо от того, как выглядят элементы списка (например в виде строк таблицы) | a list of species in the search results or somewhere else. It's named so regardless of how the elements of the list look (for example, they are table rows) |
+
+## Angular app
+### Pages
+Page component should have a name ending with `Page`. <br>
+Name: `ErrorPageComponent` <br>
+Component selector: `app-error-page`

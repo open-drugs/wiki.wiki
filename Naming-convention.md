@@ -15,3 +15,6 @@
 Page component should have a name ending with `Page`. <br>
 Name: `ErrorPageComponent` <br>
 Component selector: `app-error-page`
+
+### Class constants
+You can use uppercase naming: `HELP_PAGE_ROUTES`

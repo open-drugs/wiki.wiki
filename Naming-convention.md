@@ -1,7 +1,7 @@
 # Naming convention for the data and code entities
 
 | Term in code | Disambiguation `RU` | Disambiguation `EN` |
-| -- |--:| --:|
+| :-- |:-- | :--|
 | drug | вещество | drug, formulation |
 | species | вид, модельный организм | species, model organism |
 | active substance | действующее вещество | — |

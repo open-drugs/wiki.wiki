@@ -8,3 +8,4 @@
 5. Don't use too much nested `ng-container`s.
 6. Don't make complex conditions in template inside `*ngIf`. Set a public variable value depending on these conditions.
 7. Prefer not to use function calls in a template.
+8. When outputing untrusted content, sanitize DOM.

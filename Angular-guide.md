@@ -20,6 +20,7 @@
 10. Don't be obsessed with `div`s. Write semantic HTML.
 11. Don't forget attributes. The ones people often forget about: `alt`, `aria`, `target`, `for`, `tabindex`.
 12. We separate blocks of code with only one new line break between them.
+13. Don't forget to set `:host` styles of the component.
 
 ## Logic
 1. See TypeScript guide.

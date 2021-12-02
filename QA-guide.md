@@ -3,3 +3,22 @@
 
 ### Test case template
 
+## Unit tests
+### AAA principle
+### Basic unit test
+Example (Jasmine, TypeScript)
+
+```
+```
+
+- How to test response data
+- How to test if component receives data
+- How to test if data was handled properly
+- How to test UI
+
+### TDD methodology
+
+## Integration tests
+
+
+

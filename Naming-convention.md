@@ -4,9 +4,14 @@
 
 | Term in code | Disambiguation `RU` | Disambiguation `EN` |
 | :-- |:-- | :--|
-| drug | вещество | drug, formulation |
+| drug | вещество | drug, formulation, compound, active substance |
 | species _(singular)_ | вид, модельный организм | species, model organism |
-| active substance | действующее вещество | — |
+| strain | линия организма | strain, breed |
+| cohort size | количество организмов в выборке | cohort size, sample size |
+| experiment | эксперимент по продлению жизни модельного организма | intervention, treatment |
+| intervention | вмешательство, применяемое к организмам в эксперименте (медикаментозное, диета, нагрузка, другое...) | - |
+| control group | контрольная группа организмов (над ней не проводилось вмешательства) | - |
+| treatment group | группа организмов, над которой проводилось вмешательство | treatment group, experiment group |
 | drugs list | список веществ в поисковой выдаче или где-л. еще. Называется так независимо от того, как выглядят элементы списка (например в виде строк таблицы) | a list of substances in the search results or somewhere else. It's named so regardless of how the elements of the list look (for example, they are table rows) |
 | species list | список организмов в поисковой выдаче или где-л. еще. Называется так независимо от того, как выглядят элементы списка (например в виде строк таблицы) | a list of species in the search results or somewhere else. It's named so regardless of how the elements of the list look (for example, they are table rows) |
 

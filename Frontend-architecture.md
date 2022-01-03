@@ -1,1 +1,1 @@
-![diagram](/frontend-architecture.drawio.svg)
+![diagram](https://github.com/open-drugs/wiki/blob/65a5eed349ef0cd3e786c0a8fbc39756c2ea75ec/frontend-architecture.drawio.svg)

@@ -27,3 +27,6 @@
 2. Don't forget to unsubscribe.
 3. Every class method should have only one purpose.
 4. Avoid circular dependencies. Keep your code simple.
+
+## External libraries
+1. For Angular Material use [official guidelines](https://material.angular.io/guide/theming-your-components) when customizing components 
